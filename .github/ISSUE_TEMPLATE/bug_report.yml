@@ -1,0 +1,64 @@
+name: "🐞 Bug / 文档错误"
+description: "错别字、失效链接、清单/校验失败、内容自相矛盾、模板没法用。"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请**不要**贴 API Key、Cookie、账号、个人数据、客户素材或内部项目信息。
+        发之前可以先跑一下 `python scripts/validate_repo.py`。
+  - type: input
+    id: where
+    attributes:
+      label: "涉及文件 / 位置"
+      description: "例如 SKILL.md §3、references/grammars/22-animation-timing.md、README.md 的某行。"
+      placeholder: "references/... 第 N 行"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "期望是什么"
+      description: "它现在为什么不对 / 容易误导？"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "实际是什么 / 复现方式"
+      description: "命令输出、报错原文（脱敏后）、或你观察到的现象。"
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: "仓库版本 / 提交"
+      options:
+        - "v1.0.0（当前 main）"
+        - "其他 / 不确定"
+      default: 0
+    validations:
+      required: false
+  - type: dropdown
+    id: kind
+    attributes:
+      label: "问题类型"
+      options:
+        - "文档 / 错别字 / 失效链接"
+        - "清单 / 哈希 / CI 校验失败"
+        - "语法内容自相矛盾 / 难理解"
+        - "模板 / 脚本文本问题"
+        - "其他"
+      default: 0
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "确认"
+      options:
+        - label: "我确认内容里没有密钥、Cookie、个人数据或客户素材。"
+          required: true
+        - label: "我已搜索过现有 issue，避免重复。"
+          required: false

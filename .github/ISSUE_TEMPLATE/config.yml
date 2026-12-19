@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📖 先读：QUICKSTART 与使用指南"
+    url: "https://github.com/turtlefb1222/kling-action-impact/blob/main/QUICKSTART.md"
+    about: "安装、5 分钟上手、该读哪个 grammar，以及常见坑。"
+  - name: "🔒 私下报告安全问题（不要开公开 issue）"
+    url: "https://github.com/turtlefb1222/kling-action-impact/security/advisories/new"
+    about: "密钥泄露、隐私、提示词注入、供应链等敏感问题请走私密渠道。"

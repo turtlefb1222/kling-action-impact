@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this skill or its prompt patterns in your work, please cite it as below."
+title: "kling-action-impact: a director skill for Kling 4.5 Preview"
+type: software
+authors:
+  - name: "kling-action-impact contributors"
+version: 1.0.0
+date-released: "2026-12-19"
+license: Apache-2.0
+repository-code: "https://github.com/turtlefb1222/kling-action-impact"
+url: "https://github.com/turtlefb1222/kling-action-impact"
+abstract: >-
+  Community director skill for Kling / Kling 4.5 Preview: 23 on-demand grammars for
+  action, timing, color, camera, drama and hand-drawn impact frames, plus prompt
+  patterns, review-and-repair guidance, templates and runtime boundaries.
+keywords:
+  - kling
+  - kling-4.5
+  - ai-video
+  - prompt-engineering
+  - storyboard
+  - agent-skill
+  - animation-timing
+  - color-direction

@@ -1,0 +1,28 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local / secrets (never commit real credentials or customer material)
+.env
+.env.*
+*.local.md
+*.local.json
+
+# Build / temp
+dist/
+build/
+*.tmp
+*.log

@@ -1,0 +1,34 @@
+# Default: normalize newly added text files to LF on commit.
+* text=auto eol=lf
+
+*.md   text eol=lf
+*.mdx  text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.py   text eol=lf
+*.txt  text eol=lf
+*.cff  text eol=lf
+
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.gif  binary
+*.zip  binary
+
+# ---------------------------------------------------------------------------
+# v1.0.0 skill payload: preserved byte-for-byte (built with CRLF) so the
+# published MANIFEST.json / SHA256SUMS.txt stay valid in the repository.
+# These rules must stay LAST so they override the generic rules above.
+# ---------------------------------------------------------------------------
+/SKILL.md       -text
+/README.md      -text
+/QUICKSTART.md  -text
+/FOR_AGENTS.md  -text
+/CHANGELOG.md   -text
+/NOTICE.md      -text
+/MANIFEST.json  -text
+/SHA256SUMS.txt -text
+/references/**  -text
+/templates/**   -text

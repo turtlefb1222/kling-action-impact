@@ -1,0 +1,41 @@
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+[*.py]
+indent_size = 4
+
+[*.md]
+trim_trailing_whitespace = false
+
+[Makefile]
+indent_style = tab
+
+# v1.0.0 skill payload is kept CRLF (byte-identical to the released package;
+# MANIFEST.json / SHA256SUMS.txt are computed over these exact bytes).
+[SKILL.md]
+end_of_line = crlf
+[README.md]
+end_of_line = crlf
+[QUICKSTART.md]
+end_of_line = crlf
+[FOR_AGENTS.md]
+end_of_line = crlf
+[CHANGELOG.md]
+end_of_line = crlf
+[NOTICE.md]
+end_of_line = crlf
+[MANIFEST.json]
+end_of_line = crlf
+[SHA256SUMS.txt]
+end_of_line = crlf
+[references/**.md]
+end_of_line = crlf
+[templates/*.md]
+end_of_line = crlf

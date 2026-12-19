@@ -1,0 +1,73 @@
+name: "🎬 Grammar 试跑反馈（成功/失败都要）"
+description: "用某个 grammar 的提示词实际跑 Kling 之后，哪些成立、哪些翻车、最早断在哪。"
+title: "[Grammar feedback] "
+labels: ["grammar-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        最有价值的贡献是**可复现的证据**。请只贴可公开的提示词要点与观察，不要贴客户素材、未发布项目剧情、账号信息。
+  - type: dropdown
+    id: grammar
+    attributes:
+      label: "主要用了哪个 grammar"
+      options:
+        - "22 动画时间"
+        - "23 色彩导演"
+        - "18 手绘冲击帧"
+        - "02 连续空间"
+        - "05 群战"
+        - "06 追逐"
+        - "04 对白与表演 / 21 文戏总纲"
+        - "其他（写在下面）"
+      default: 0
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: "运行条件"
+      description: "Kling 版本 / 入口、时长、分辨率、画风、是否首帧图、是否图生视频。"
+      placeholder: "例：Kling 4.5 Preview，5s，480p，日系二维，文生视频，无参考图"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: "提示词要点 / 可公开的片段"
+      description: "不必贴全文；请保留决定效果的关键句（尤其是时间、动作、颜色、镜头）。"
+    validations:
+      required: false
+  - type: textarea
+    id: result
+    attributes:
+      label: "结果：什么成立 / 什么翻车 / 最早断点"
+      description: "按 review-and-repair 的口径：正常速看第一遍 + 慢放/静音/逐帧；指出最早出问题的时刻。"
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: "总体"
+      options:
+        - "达到（可以给其他人参考）"
+        - "部分成立（有明确可用片段）"
+        - "翻车（能定位原因）"
+        - "说不清 / 需要讨论"
+      default: 1
+    validations:
+      required: false
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "对 grammar 的最小修正建议（可选）"
+      description: "哪条规则应该改？加什么反例？"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: "确认"
+      options:
+        - label: "我确认以上内容可公开，且不含密钥、个人数据、客户素材或未获授权的素材。"
+          required: true
