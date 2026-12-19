@@ -21,8 +21,6 @@ indent_style = tab
 # MANIFEST.json / SHA256SUMS.txt are computed over these exact bytes).
 [SKILL.md]
 end_of_line = crlf
-[README.md]
-end_of_line = crlf
 [QUICKSTART.md]
 end_of_line = crlf
 [FOR_AGENTS.md]

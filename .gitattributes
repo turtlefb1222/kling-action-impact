@@ -23,7 +23,6 @@
 # These rules must stay LAST so they override the generic rules above.
 # ---------------------------------------------------------------------------
 /SKILL.md       -text
-/README.md      -text
 /QUICKSTART.md  -text
 /FOR_AGENTS.md  -text
 /CHANGELOG.md   -text
