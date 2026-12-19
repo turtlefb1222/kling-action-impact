@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="kling-action-impact — a director skill for Kling 4.5: turn what you want the audience to see into shot, action, timing, color and review language" width="100%">
+  <img src="assets/banner.en.png" alt="kling-action-impact — a director skill for Kling 4.5: turn what you want the audience to see into shot, action, timing, color and review language" width="100%">
 </p>
 
 # kling-action-impact
@@ -13,9 +13,11 @@ Turn "what should the audience notice?" into executable shot, action, timing, co
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [English](README.en.md) · [简体中文](README.md)
 
-[30-second tour](#30-second-tour) · [The 23 grammars](#the-23-grammars) · [What's inside](#whats-inside) · [Install](#install) · [Evidence & limits](#evidence-and-limits) · [Community & license](#community-and-license)
+[30-second tour](#30-second-tour) · [The 23 grammars](#the-23-grammars) · [What's inside](#whats-inside) · [Install](#install) · [Troubleshooting](#troubleshooting-first-dont-rerun) · [Evidence & limits](#evidence-and-limits) · [Principles](#design-principles) · [Community & license](#community-and-license)
 
 > A community **open-source** direction library — **not affiliated with Kling**. No API keys, cookies, accounts or personal data are included.
+
+> ⚠️ **Language note:** the skill content — `SKILL.md`, the 23 grammars, prompt patterns, review guide and templates — **and the prompts it produces are written in Chinese (中文)**. This English README is an overview; you will need a Chinese-capable agent / model to use the skill properly.
 
 ## What it is / what it is not
 
@@ -30,7 +32,7 @@ Turn "what should the audience notice?" into executable shot, action, timing, co
 ## 30-second tour
 
 <p align="center">
-  <img src="assets/flow.png" alt="From one sentence to a shootable shot: state 4 things → pick 1–2 grammars → plan before drafting → sample / review / minimal repair" width="100%">
+  <img src="assets/flow.en.png" alt="From one sentence to a shootable shot: state 4 things → pick 1–2 grammars → plan before drafting → sample / review / minimal repair" width="100%">
 </p>
 
 ### Paste this into your agent
@@ -109,12 +111,28 @@ Release v1.0.0 also ships a downloadable skill zip (38 files; SHA-256 on the rel
 4. Review the clip with `review-and-repair`: watch at normal speed first, then slow-mo / muted / desaturated / frame-step. Fix the earliest break; do not default to adding length or effects.
 5. For paid generation, uploads, long clips or reruns: confirm spec and budget first.
 
+## Troubleshooting first: don't rerun
+
+Work through [`references/review-and-repair.md`](references/review-and-repair.md). **Do not respond by adding actions, effects or seconds**:
+
+1. **Experience it first, then dissect**: watch at normal speed once, then slow-mo / muted / desaturated / frame-step; 0.5 s contact sheets lie.
+2. **Check independently**: subject / opponent / landmark / camera — one at a time, don't let one drag the others.
+3. **Find the earliest break**: speed, force and action logic → color and attention competition → impact frames / drama / sound.
+4. **Fix the earliest one only**: change one thing, no stacking; drop complex mechanisms to a 480p sample or split the scene first.
+
 ## Evidence and limits
 
 - Distilled from **8 batches, 109 clips, 1047 seconds** of 480p text-to-video experiments and multiple revision rounds (Dec 2026); only general direction experience is kept. **No test clips, prompts, score sheets, personal data or credentials are included.**
 - Real cases and clip-by-clip reviews: Bilibili video <https://www.bilibili.com/video/BV1LWUEzJEKN/> (Chinese).
 - Experience is tagged by **evidence level** (measured / inferred / to verify); one success is not a law, and this pack is not the only truth.
 - No guarantee for personal art styles, abstract exploration or any specific result; state your style explicitly and keep your writing freedom.
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1LWUEzJEKN/">
+    <img src="assets/demo-cover.jpg" alt="Bilibili video: How to use Kling 4.5? 109 self-funded tests!" width="60%">
+  </a><br>
+  <sub>▶ Click the cover to watch the tests (Bilibili, <b>in Chinese</b>): <a href="https://www.bilibili.com/video/BV1LWUEzJEKN/">How to use Kling 4.5? 109 clips tested</a> · 8 batches / 109 clips / 1047 s 480p</sub>
+</p>
 
 ## Limitations (read first)
 
@@ -125,11 +143,21 @@ Release v1.0.0 also ships a downloadable skill zip (38 files; SHA-256 on the rel
 - Community effort, **unofficial**; no warranty of effect, copyright or compliance. Confirm materials, likeness/character rights and platform terms yourself.
 - **Do not treat this pack as the only truth**; keep writing freedom, user goals and measured evidence first.
 
+## Design principles
+
+- **Viewing value first, then shots**: what change should the audience remember? No default standoff, explanation or reset.
+- **Style is a must-pass item**: if the user asks for Japanese 2D / cel-shading, put it in the prompt and the review; don't default to live-action realism.
+- **Read 1–2 grammars on demand**: stacking all 23 into one prompt only makes them fight; the mechanism whose removal hurts your goal most is the main grammar.
+- **No quotas**: no fixed number of shots, actions, exposures, colors or effects; one primary action first.
+- **Evidence levels**: measured / inferred / to verify are kept apart; one success is not a law.
+- **Keep writing freedom**: titles and creator tags do not replace mechanisms; don't pile up tricks.
+
 ## Community and license
 
 Issues and PRs are welcome — the most valuable contributions are **reproducible evidence, counter-examples and minimal repairs**, not "universal tricks".
 
 - Contributing: [CONTRIBUTING.md](CONTRIBUTING.md) (evidence levels, PR checklist, how to run validation)
+- Releases: [CHANGELOG.md](CHANGELOG.md) · [Release v1.0.0](https://github.com/turtlefb1222/kling-action-impact/releases/tag/v1.0.0) · [release notes archive](docs/releases/v1.0.0.md)
 - Code of Conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) (Contributor Covenant 2.1)
 - Security / privacy: [SECURITY.md](SECURITY.md) — do not post sensitive details publicly; report privately
 - Support: [SUPPORT.md](SUPPORT.md)
