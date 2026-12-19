@@ -99,7 +99,7 @@ cp -r kling-action-impact ~/.agents/skills/kling-action-impact   # 路径以你�
 ```
 
 **本仓库不包含、也不需要任何 API Key、Cookie、账号或登录方式。** 用你自己的合法 Kling 入口，遵守平台条款。
-Release v1.0.0 另有可直接下载的 skill zip（38 文件，SHA-256 见 release 页）。
+Release v1.0.0 另有可直接下载的 skill zip（38 文件，SHA-256 见 release 页）。注：该 zip 是 **v1.0.0 首版打包**（`README.md` 为旧版上手说明）；仓库 README 在发布后升级为着陆页并补了 MIT / 英文 / 社区治理文件，**Skill 本体（SKILL.md、23 语法、refs、模板）一字未改**，zip 校验以附件 SHA-256 或 zip 内 `SHA256SUMS.txt` 为准。
 
 ## 怎么用（人类版）
 

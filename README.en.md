@@ -101,7 +101,7 @@ cp -r kling-action-impact ~/.agents/skills/kling-action-impact   # adjust to you
 ```
 
 **This repo contains no API keys, cookies, accounts or login instructions.** Use your own legitimate Kling access and follow the platform terms.
-Release v1.0.0 also ships a downloadable skill zip (38 files; SHA-256 on the release page).
+Release v1.0.0 also ships a downloadable skill zip (38 files; SHA-256 on the release page). Note: that zip is the **original v1.0.0 package** (its `README.md` is the earlier quick-start readme); the repo README was later upgraded to this landing page and MIT / English / community files were added — **the skill payload itself (SKILL.md, 23 grammars, refs, templates) is unchanged**. Verify the zip by its asset SHA-256 or the `SHA256SUMS.txt` inside the zip.
 
 ## Use it (for humans)
 
