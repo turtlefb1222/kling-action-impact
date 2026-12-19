@@ -2,7 +2,7 @@
 
 感谢你愿意改进 **kling-action-impact**。这是一个由实测经验整理的导演方法库，最缺的是**可复现的证据、反例和最小修复**，不是更多“万能技巧”。欢迎 issue、PR、翻译和验片记录。
 
-> English summary: we welcome evidence-backed issues and small focused PRs. Run `python scripts/validate_repo.py` before submitting. By contributing you agree your contribution is licensed under Apache-2.0. Never include credentials, personal data, customer footage, or third-party copyrighted assets.
+> English summary: we welcome evidence-backed issues and small focused PRs. Run `python scripts/validate_repo.py` before submitting. By contributing you agree your contribution is licensed under MIT. Never include credentials, personal data, customer footage, or third-party copyrighted assets.
 
 ## 可以贡献什么
 
@@ -62,7 +62,7 @@ python scripts/validate_repo.py
 - [ ] 已在 `CHANGELOG.md` 的 `Unreleased` 记录（面向用户的变化才写）
 - [ ] 无密钥、Cookie、个人数据、客户素材、绝对路径、内部项目名
 - [ ] 新的经验性结论标了证据层级（实测 / 推断 / 待验证），没有“保证/永远”
-- [ ] 同意以 [Apache-2.0](LICENSE) 发布我的贡献
+- [ ] 同意以 [MIT](LICENSE) 发布我的贡献
 
 ## 提交信息与流程
 
@@ -72,4 +72,4 @@ python scripts/validate_repo.py
 
 ## 许可
 
-除非另有明确说明，你向本仓库提交的贡献（Contribution）按 [Apache License 2.0](LICENSE) 授权。请勿提交与 Apache-2.0 不兼容的第三方内容。
+除非另有明确说明，你向本仓库提交的贡献（Contribution）按 [MIT License](LICENSE) 授权。请勿提交与本许可不兼容的第三方内容。

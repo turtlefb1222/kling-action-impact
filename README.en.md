@@ -1,6 +1,6 @@
 # kling-action-impact · a director skill for Kling
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Validate repository](https://github.com/turtlefb1222/kling-action-impact/actions/workflows/validate.yml/badge.svg)](https://github.com/turtlefb1222/kling-action-impact/actions/workflows/validate.yml)
 [![Version](https://img.shields.io/badge/version-1.0.0-f1bf83)](CHANGELOG.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -77,7 +77,7 @@ access and follow the platform's terms.
 - **Security**: [SECURITY.md](SECURITY.md) — report privately via GitHub Security Advisories.
 - **Support**: [SUPPORT.md](SUPPORT.md).
 - **Citation**: [CITATION.cff](CITATION.cff).
-- **License**: [Apache License 2.0](LICENSE). `NOTICE.md` contains provenance, non-affiliation and usage notes.
+- **License**: [MIT License](LICENSE). `NOTICE.md` contains provenance, non-affiliation and usage notes.
 
 > Kling / 可灵 are trademarks of their respective owners and are used only to describe the platform this skill targets.
 > This project is unofficial and is not endorsed by Kling.

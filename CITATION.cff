@@ -6,7 +6,7 @@ authors:
   - name: "kling-action-impact contributors"
 version: 1.0.0
 date-released: "2026-12-19"
-license: Apache-2.0
+license: MIT
 repository-code: "https://github.com/turtlefb1222/kling-action-impact"
 url: "https://github.com/turtlefb1222/kling-action-impact"
 abstract: >-
